@@ -1,0 +1,68 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="8dp"
+    android:background="@drawable/food_card_bg"
+    android:clipToOutline="true">
+
+
+    <ImageView
+        android:id="@+id/foodImage"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Food image"
+        android:background="#FFF3E0"
+        android:padding="2dp"/>
+
+
+    <TextView
+        android:id="@+id/foodName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Food Name"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:paddingTop="8dp"
+        android:textColor="#E65100"/>
+
+
+    <TextView
+        android:id="@+id/foodCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="All recipes"
+        android:textSize="14sp"
+        android:textColor="#FF8F00"
+        android:paddingTop="2dp"/>
+
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="4dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/foodRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4.5"
+            android:textSize="14sp"
+            android:textColor="#FFD600"
+        android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/foodCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" (1k+)"
+            android:textSize="14sp"
+            android:textColor="#FFA000"
+            android:paddingStart="4dp"/>
+    </LinearLayout>
+
+</LinearLayout>

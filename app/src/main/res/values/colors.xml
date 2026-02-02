@@ -1,0 +1,13 @@
+<resources>
+    <!-- Main backgrounds -->
+    <color name="bg_screen">#FF7900</color>
+    <color name="bg_card">#FFF3E0</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#E65100</color>
+    <color name="text_secondary">#FF8F00</color>
+    <color name="text_rating">#FFD600</color>
+
+
+    <color name="border_card">#FFCC80</color>
+</resources>
